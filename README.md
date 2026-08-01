@@ -296,4 +296,4 @@ Below are key configurations that you may want to customize:
 
 If you have any questions, concerns, or suggestions, feel free to contact.
 
-- **Email:** [rutwij0507.rg@gmail.com](mailto:rutwij0507.rg@gmail.com)
+- **Email:** [pradnyakhamkar8@gmail.com](mailto:rutwij0507.rg@gmail.com)
